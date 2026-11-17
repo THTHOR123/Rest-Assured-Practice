@@ -2,16 +2,16 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-11-16T10:17:57 IST" name="Default suite" finished-at="2026-11-16T10:17:59 IST" duration-ms="2758">
+  <suite started-at="2026-11-17T22:05:34 IST" name="Default suite" finished-at="2026-11-17T22:05:36 IST" duration-ms="1610">
     <groups>
     </groups>
-    <test started-at="2026-11-16T10:17:57 IST" name="Default test" finished-at="2026-11-16T10:17:59 IST" duration-ms="2758">
-      <class name="basics.PatchToPartiallyUpdateAResource">
-        <test-method signature="patchRequest()[pri:0, instance:basics.PatchToPartiallyUpdateAResource@5bf0d49]" started-at="2026-11-16T10:17:57 IST" name="patchRequest" finished-at="2026-11-16T10:17:59 IST" duration-ms="2715" status="PASS">
+    <test started-at="2026-11-17T22:05:34 IST" name="Default test" finished-at="2026-11-17T22:05:36 IST" duration-ms="1610">
+      <class name="basics.ExtractValueFromResponse">
+        <test-method signature="extractResponse()[pri:0, instance:basics.ExtractValueFromResponse@5bf0d49]" started-at="2026-11-17T22:05:34 IST" name="extractResponse" finished-at="2026-11-17T22:05:36 IST" duration-ms="1565" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- patchRequest -->
-      </class> <!-- basics.PatchToPartiallyUpdateAResource -->
+        </test-method> <!-- extractResponse -->
+      </class> <!-- basics.ExtractValueFromResponse -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
