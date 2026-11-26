@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="basics.PatchToPartiallyUpdateAResource">
+      <class name="basics.AssertMembershipInJsonArray">
         <methods>
-          <include name="patchRequest"/>
+          <include name="execute"/>
         </methods>
-      </class> <!-- basics.PatchToPartiallyUpdateAResource -->
+      </class> <!-- basics.AssertMembershipInJsonArray -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

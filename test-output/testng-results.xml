@@ -2,16 +2,16 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-11-17T22:05:34 IST" name="Default suite" finished-at="2026-11-17T22:05:36 IST" duration-ms="1610">
+  <suite started-at="2026-11-26T22:19:53 IST" name="Default suite" finished-at="2026-11-26T22:19:54 IST" duration-ms="1396">
     <groups>
     </groups>
-    <test started-at="2026-11-17T22:05:34 IST" name="Default test" finished-at="2026-11-17T22:05:36 IST" duration-ms="1610">
-      <class name="basics.ExtractValueFromResponse">
-        <test-method signature="extractResponse()[pri:0, instance:basics.ExtractValueFromResponse@5bf0d49]" started-at="2026-11-17T22:05:34 IST" name="extractResponse" finished-at="2026-11-17T22:05:36 IST" duration-ms="1565" status="PASS">
+    <test started-at="2026-11-26T22:19:53 IST" name="Default test" finished-at="2026-11-26T22:19:54 IST" duration-ms="1396">
+      <class name="basics.ExtractSingleValueInVariable">
+        <test-method signature="execute()[pri:0, instance:basics.ExtractSingleValueInVariable@5bf0d49]" started-at="2026-11-26T22:19:53 IST" name="execute" finished-at="2026-11-26T22:19:54 IST" duration-ms="1359" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- extractResponse -->
-      </class> <!-- basics.ExtractValueFromResponse -->
+        </test-method> <!-- execute -->
+      </class> <!-- basics.ExtractSingleValueInVariable -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
